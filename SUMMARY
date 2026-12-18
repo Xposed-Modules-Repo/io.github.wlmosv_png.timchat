@@ -1,0 +1,1 @@
+解密 TIM（com.tencent.tim）本地数据库，在 App 内直接浏览会话与聊天气泡、全文搜索消息，按会话 / 时间 / 内容 / 格式选择性导出为 TXT、Markdown、HTML、JSON、JSONL、CSV，可打包 ZIP。全程本机只读，不联网、不上传。
